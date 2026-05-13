@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Nunito", sans-serif;
+
+  --color-brand-pink: #FFD1DC;
+  --color-brand-purple: #E0B0FF;
+  --color-brand-gold: #D4AF37;
+  --color-brand-luxury: #2D1B36;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans bg-white text-gray-900;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-[28px] md:text-[30px] font-bold;
+  }
+}
+
+.glass-header {
+  @apply sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-brand-pink/20;
+}
+
+.premium-card {
+  @apply rounded-3xl overflow-hidden bg-white shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 border border-brand-pink/10;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F9E271 50%, #D4AF37 100%);
+}
+
+.luxury-gradient {
+  background: linear-gradient(135deg, #FDFCFB 0%, #E2D1C3 100%);
+}
+
+.pink-purple-gradient {
+  background: linear-gradient(135deg, #FFD1DC 0%, #E0B0FF 100%);
+}
